@@ -6,8 +6,6 @@
 
 ![Animated projection of a rotating 4D hypercube](animated_tesseract.gif)
 
-For the preview to appear on GitHub, keep `animated_tesseract.gif` in the same folder as this README and include both files in the repository.
-
 ## Features
 
 - Import `.gif` files as reference image planes in the viewport.
